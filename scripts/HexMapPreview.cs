@@ -43,8 +43,10 @@ public partial class HexMapPreview : Node3D
 		if (previewRoot != null)
 			return previewRoot;
 
-		previewRoot = new Node3D();
-		previewRoot.Name = PreviewRootName;
+		previewRoot = new Node3D
+		{
+			Name = PreviewRootName
+		};
 		AddChild(previewRoot);
 
 		if (SavePreviewIntoScene && GetTree().EditedSceneRoot != null)
@@ -141,7 +143,7 @@ public partial class HexMapPreview : Node3D
 		return new Vector3(x, y, z);
 	}
 
-	private int HexDistanceFromOrigin(int q, int r)
+	private static int HexDistanceFromOrigin(int q, int r)
 	{
 		int s = -q - r;
 		return (Math.Abs(q) + Math.Abs(r) + Math.Abs(s)) / 2;

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cbnikm8jk4t4e"]
+
+[ext_resource type="Script" uid="uid://crro615xhvhcd" path="res://scripts/HexMapPreview.cs" id="1_r0jnc"]
+[ext_resource type="PackedScene" uid="uid://cdewbq67rnsij" path="res://assets/tiles/hex_base_flat.glb" id="2_fchxt"]
+[ext_resource type="PackedScene" uid="uid://dmd73gs2k502x" path="res://assets/tiles/hex_sea.glb" id="3_5y7pj"]
+
+[node name="HexMapPreview" type="Node3D" unique_id=760153266]
+script = ExtResource("1_r0jnc")
+LandTileScene = ExtResource("2_fchxt")
+SeaTileScene = ExtResource("3_5y7pj")
+SeaThickness = 2
