@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="exploitation"
-run/main_scene="uid://cbnikm8jk4t4e"
+run/main_scene="res://scenes/hex_movement_preview.tscn"
 config/features=PackedStringArray("4.6", "C#", "Forward Plus")
 config/icon="res://icon.svg"
 
